@@ -1,0 +1,184 @@
+/* Keyframes for animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: linear-gradient(90deg, #1e3a8a, #3b82f6, #06b6d4); /* biru ke cyan */
+  border-bottom: 1px solid #444;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1s ease-out;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8rem 2rem 4rem;
+  background: radial-gradient(circle at top left, #f59e0b, #f97316, #ef4444); /* gradasi oranye ke merah */
+  color: #f3f4f6;
+  box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1.5s ease-out;
+}
+
+/* About Section */
+.about {
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #10b981, #3b82f6, #8b5cf6); /* hijau ke biru ke ungu */
+  border-radius: 0.5rem;
+  color: #f3f4f6;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  animation: fadeIn 1s ease-out forwards;
+  animation-delay: 0.5s;
+}
+
+/* Work Section */
+.work {
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #f43f5e, #ec4899, #f472b6); /* merah muda ke pink */
+  border-radius: 0.5rem;
+  color: #f3f4f6;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  animation: fadeIn 1s ease-out forwards;
+  animation-delay: 1s;
+}
+
+/* Skill Card */
+.skill-card {
+  background: linear-gradient(145deg, #22c55e, #06b6d4, #3b82f6); /* hijau ke cyan ke biru */
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  color: #f3f4f6;
+  transition: transform 0.3s, background 0.3s, box-shadow 0.3s, opacity 0.3s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  animation: fadeIn 1s ease-out forwards;
+  animation-delay: 1.5s;
+}
+
+.skill-card:hover {
+  transform: scale(1.05);
+  background: linear-gradient(145deg, #16a34a, #0ea5e9, #2563eb);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  opacity: 0.9;
+}
+
+/* Project Card */
+.project-card {
+  background: linear-gradient(145deg, #f59e0b, #f97316, #ef4444); /* oranye ke merah */
+  border-radius: 0.75rem;
+  padding: 1rem;
+  border: 1px solid #fff3; /* subtle border */
+  color: #f3f4f6;
+  transition: transform 0.3s, background 0.3s, box-shadow 0.3s, opacity 0.3s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  animation: fadeIn 1s ease-out forwards;
+  animation-delay: 2s;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+  background: linear-gradient(145deg, #f87171, #f43f5e, #e11d48); /* merah gradient saat hover */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  opacity: 0.9;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background-color: #1a1a1a;
+  color: #f3f4f6;
+}
+
+.dark-mode .navbar {
+  background: linear-gradient(90deg, #0f172a, #1e293b, #334155);
+}
+
+.dark-mode .hero {
+  background: radial-gradient(circle at top left, #7c2d12, #9a3412, #dc2626);
+}
+
+.dark-mode .about {
+  background: linear-gradient(135deg, #064e3b, #1e40af, #581c87);
+}
+
+.dark-mode .work {
+  background: linear-gradient(135deg, #9d174d, #be185d, #db2777);
+}
+
+.dark-mode .skill-card {
+  background: linear-gradient(145deg, #166534, #0891b2, #1d4ed8);
+}
+
+.dark-mode .skill-card:hover {
+  background: linear-gradient(145deg, #14532d, #0e7490, #1e3a8a);
+}
+
+.dark-mode .project-card {
+  background: linear-gradient(145deg, #7c2d12, #9a3412, #dc2626);
+}
+
+.dark-mode .project-card:hover {
+  background: linear-gradient(145deg, #991b1b, #b91c1c, #dc2626);
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0.5rem 1rem;
+  }
+
+  .hero {
+    padding: 6rem 1rem 2rem;
+  }
+
+  .about, .work {
+    padding: 2rem 1rem;
+  }
+
+  .skill-card, .project-card {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 4rem 0.5rem 1rem;
+  }
+
+  .about, .work {
+    padding: 1rem 0.5rem;
+  }
+}
